@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light ">
+        <div class="container-fluid ">
+          <img src="images/logo.png" alt="..." width="50px" height="50px" />
+          <a class="navbar-brand text-primary mx-4 horas" href="#"
+            >Horas Store</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About Us</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Cars
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="#">BMW M4</a></li>
+                  <li><a class="dropdown-item" href="#">BMW M5</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">BMW M8</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">BMW X6</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">BMW X7</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About Us</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button
+                class="btn btn-outline-primary mx-2 bg-primary text-light"
+                type="submit"
+              >
+                Search
+              </button>
+              <div>
+
+              
+              <button
+                type="button"
+                class="btn btn-outline-primary login-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#exampleModal"
+              >
+                Login
+              </button>
+              <div
+                class="modal modal10 fade login-btn"
+                id="exampleModal"
+                tabindex="-1"
+                aria-labelledby="exampleModalLabel"
+                aria-hidden="true"
+              >
+
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="exampleModalLabel">
+                        Login
+                      </h1>
+                      <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                      ></button>
+                    </div>
+                    <div class="modal-body">
+                      <form>
+                        <div class="mb-3">
+                          <label for="recipient-name" class="col-form-label"
+                            >Email address</label
+                          >
+                          <input
+                            type="text"
+                            class="form-control"
+                            id="recipient-name"
+                            placeholder="Enter Your Email"
+                          />
+                        </div>
+                        <div class="mb-3">
+                          <label for="message-text" class="col-form-label"
+                            >password</label
+                          >
+                          <input
+                            type="password"
+                            class="form-control"
+                            id="recipient-name"
+                            placeholder="*****"
+                          />
+                        </div>
+                        <div class="mb-3">
+                          <input type="checkbox" class="form-check-input" />
+                          <label for="message-text" class="form-check-label"
+                            >Remember me</label
+                          >
+                        </div>
+                      </form>
+                    </div>
+                    <div class="modal-footer">
+                      <button
+                        type="button"
+                        class="btn btn-primary w-100"
+                        data-bs-dismiss="modal"
+                      >
+                        Log in
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div> <!--  -->
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="home">
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="3"
+            aria-label="Slide 4"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Images/bmw m4.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>BMW M4</h5>
+              <p>
+                Some representative placeholder content for the first slide.
+              </p>
+              <button class="btn btn-outline-primary text-light">
+                Call Us
+              </button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="Images/bmw m5.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>BMW M5</h5>
+              <p>
+                Some representative placeholder content for the second slide.
+              </p>
+              <button class="btn btn-outline-primary text-light">
+                Call Us
+              </button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="Images/bmw m6.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>BMW M6</h5>
+              <p>
+                Some representative placeholder content for the third slide.
+              </p>
+              <button class="btn btn-outline-primary text-light">
+                Call Us
+              </button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="Images/bmw m8.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>BMW M8</h5>
+              <p>
+                Some representative placeholder content for the third slide.
+              </p>
+              <button class="btn btn-outline-primary text-light">
+                Call Us
+              </button>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="div2">
+      <div class="card card1 w-100 mb-3">
+        <div class="card-body">
+          <h5 class="card-title text-primary fs-3 fw-bold">Welcome</h5>
+          <p class="card-text">
+            Welcome to Horas Store - Step into a world of gourmet fast food
+            crafted with passion, percision, and premium ingredients. Whether
+            you're craving a juicy burger, artisanal pizza, or a fresh vibrant
+            salad __ we have redefined fast dining to offer you elegance flavor,
+            and comfort in every bite. Sit back, relax, and let us serve you
+            excellence __ fast.
+          </p>
+          <a href="#" class="btn btn-primary">learn more</a>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <div class="div3">
+      <div class="card w-100 mb-3 div4">
+        <div class="card-body">
+          <p class="card-text p-4 text-lg-center fs-3 fw-bold text-light">
+            The Most Famous BMW Cars In Our Store
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="accordion accordion-flush" id="accordionFlushExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button fw-bold collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseOne"
+              aria-expanded="false"
+              aria-controls="flush-collapseOne"
+            >
+              BMW M4
+            </button>
+          </h2>
+          <div
+            id="flush-collapseOne"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionFlushExample"
+          >
+            <div class="accordion-body">
+              A crispy and flavorful meal made with tender chicken pieces,
+              seasoned with special herbs and spices, coaled in crunchy crust.
+              Perfectly fried and served hot with fries, coleslaw, or your
+              favourite souce.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed fw-bold"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseTwo"
+              aria-expanded="false"
+              aria-controls="flush-collapseTwo"
+            >
+              BMW M5
+            </button>
+          </h2>
+          <div
+            id="flush-collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionFlushExample"
+          >
+            <div class="accordion-body">
+              Enjoy a variety of fresh and flavorful salads made with
+              hand-picked ingredients. Choose from classic salad, fresh garden
+              salad, tangy Greek salad with olives and fela, or creamy coleslaw
+              perfect as a healthy meal.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed fw-bold"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseThree"
+              aria-expanded="false"
+              aria-controls="flush-collapseThree"
+            >
+              BMW M6
+            </button>
+          </h2>
+          <div
+            id="flush-collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionFlushExample"
+          >
+            <div class="accordion-body">
+              Enjoy a variety of fresh and flavorful salads made with
+              hand-picked ingredients. Choose from classic salad, fresh garden
+              salad, tangy Greek salad with olives and fela, or creamy coleslaw
+              perfect as a healthy meal.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+    <section>
+      <div class="div5 mt-4">
+        <div class="card w-100 mb-5 div5">
+          <div class="card-body">
+            <p class="card-text p-2 text-lg-center fs-3 fw-bold text-light">
+              Translate from Arabic to English
+            </p>
+          </div>
+          <div class="bg-dark div6 container-fluid pt-3">
+            <p class="card-text p-2 fs-4 fw-bold text-light d-inline">
+              Write And Translate
+            </p>
+            <p class="d-inline p-2 fs-4 fw-bold text-primary">Press Here</p>
+            <!-- Button trigger modal -->
+            <button
+              type="button"
+              class="btn btn-primary d-block mt-3 mb-3"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal2"
+              data-bs-container="body"
+              data-bs-toggle="popover"
+              data-bs-placement="right"
+              data-bs-content="Right popover"
+            >
+              Copy
+            </button>
+            
+
+            <!-- Modal -->
+            <div
+              class="modal fade"
+              id="exampleModal2"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1
+                      class="modal-title text-primary fs-5"
+                      id="exampleModalLabel"
+                    >
+                      Horas Store
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">the messsage is copied</div>
+                  <div class="modal-body">
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-bs-dismiss="modal"
+                    >
+                      Close
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+             
+                <label for="comment" class="text-light"></label>
+<textarea class="form-control w-100" rows="5" id="comment" name="text" placeholder="translate:"></textarea>
+            
+          </div>
+         
+        </div>
+      </div>
+    </section>
+  <hr>
+    <section>
+      <div class="div5 mt-4">
+        <div class="card w-100 mb-5 div5">
+          <div class="card-body">
+            <p class="card-text p-2 text-lg-center fs-3 fw-bold text-light">
+              Translate from Arabic to Frensh
+            </p>
+          </div>
+          <div class="bg-dark div6 container-fluid pt-3">
+            <p class="card-text p-2 fs-4 fw-bold text-light d-inline">
+              Write And Translate
+            </p>
+            <p class="d-inline p-2 fs-4 fw-bold text-primary">Press Here</p>
+            <!-- Button trigger modal -->
+            <button
+              type="button"
+              class="btn btn-primary d-block mt-3 mb-3"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal2"
+              data-bs-container="body"
+              data-bs-toggle="popover"
+              data-bs-placement="right"
+              data-bs-content="Right popover"
+            >
+              Copy
+            </button>
+            
+
+            <!-- Modal -->
+            <div
+              class="modal fade"
+              id="exampleModal2"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1
+                      class="modal-title text-primary fs-5"
+                      id="exampleModalLabel"
+                    >
+                      Horas Store
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">the messsage is copied</div>
+                  <div class="modal-body">
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-bs-dismiss="modal"
+                    >
+                      Close
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+             
+                <label for="comment" class="text-light"></label>
+<textarea class="form-control w-100" rows="5" id="comment" name="text" placeholder="translate:"></textarea>
+            
+          </div>
+         
+        </div>
+      </div>
+    </section>
+  <hr>
+    <section>
+      <div class="div5 mt-4">
+        <div class="card w-100 mb-5 div5">
+          <div class="card-body">
+            <p class="card-text p-2 text-lg-center fs-3 fw-bold text-light">
+              Translate from Arabic to German
+            </p>
+          </div>
+          <div class="bg-dark div6 container-fluid pt-3">
+            <p class="card-text p-2 fs-4 fw-bold text-light d-inline">
+              Write And Translate
+            </p>
+            <p class="d-inline p-2 fs-4 fw-bold text-primary">Press Here</p>
+            <!-- Button trigger modal -->
+            <button
+              type="button"
+              class="btn btn-primary d-block mt-3 mb-3"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal2"
+              data-bs-container="body"
+              data-bs-toggle="popover"
+              data-bs-placement="right"
+              data-bs-content="Right popover"
+            >
+              Copy
+            </button>
+            
+
+            <!-- Modal -->
+            <div
+              class="modal fade"
+              id="exampleModal2"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1
+                      class="modal-title text-primary fs-5"
+                      id="exampleModalLabel"
+                    >
+                      Horas Store
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">the messsage is copied</div>
+                  <div class="modal-body">
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-bs-dismiss="modal"
+                    >
+                      Close
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+             
+                <label for="comment" class="text-light"></label>
+<textarea class="form-control w-100" rows="5" id="comment" name="text" placeholder="translate:"></textarea>
+            
+          </div>
+         
+        </div>
+      </div>
+    </section>
+  <hr>
+  
+
+  <section>
+    <div class="container-fluid" style="background-image: url(Images/bmws.jpg); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+        <hr>
+  </section>
+
+  <section>
+    <div class="div5 mt-4">
+        <div class="card w-100 mb-5 div5">
+          <div class="card-body">
+            <p class="card-text p-2 text-lg-center fs-3 fw-bold text-light">
+            ...Popular Cars in our Store.
+            </p>
+          </div>
+  </section>
+  <section>
+    <div class="container ">
+        <div class="row g-4  justify-content-sm-around justify-content-center">
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw m4.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW M4</h5>
+    <a href="#" class="btn btn-primary btn-show">SHOW</a>
+    <p class="card-text">A high-performance sports coupe combining power, agility, and aggressive design.</p>
+    
+  </div>
+</div>
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw m5.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW M5</h5>
+    <a href="#" class="btn btn-primary btn-show">SHOW</a>
+    <p class="card-text">A luxury sedan that delivers extreme performance with everyday comfort.</p>
+    
+  </div>
+</div>
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw m6.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW M6</h5>
+    <a href="#" class="btn btn-primary btn-show">SHOW</a>
+    <p class="card-text">A sporty luxury car offering strong performance and elegant styling.</p>
+    
+  </div>
+</div>
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw m8.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW M8</h5>
+    <a href="#" class="btn btn-primary btn-show">SHOW</a>
+    <p class="card-text">A flagship BMW model combining top-level performance with ultimate luxury.</p>
+    
+  </div>
+</div>
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw x6.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW X6</h5>
+    <a href="#" class="btn btn-primary btn-show ">SHOW</a>
+    <p class="card-text">A luxury sports SUV with a bold design and powerful performance.</p>
+    
+  </div>
+</div>
+           <div class="card card5 col-12 col-sm-6 col-md-3 col-lg-3 col-xxl-3" style="width: 26rem;">
+  <img src="Images/bmw x7.jpg" class="card-img-top pt-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title fw-bold">BMW X7</h5>
+    <a href="#" class="btn btn-primary btn-show ">SHOW</a>
+    <p class="card-text  ">A full-size luxury SUV offering maximum comfort, space, and advanced technology.</p>
+    
+  </div>
+</div>
+
+      </div> <!-- row -->
+    </div>
+  </section>
+
+   <section>
+    <div class="container-fluid mt-5" style="background-image: url(Images/bmws.jpg); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+        <hr>
+  </section>
+
+  <section>
+    <div class="div5 mt-4">
+        <div class="card w-100 mb-5 div5">
+          <div class="card-body">
+            <p class="card-text p-2 text-lg-center fs-2 fst-italic fw-bold text-light">
+            ..Thanks for
+            </p>
+          </div>
+  </section>
+   
+<section>
+  <div class="container">
+    <div class="row justify-content-center" Style="gap: 50px;">
+     <div class="card card6 text-light col-6 col-md-4">
+  <img src="Images/moaz.jpg" class="card-img card-img5" alt="...">
+  <div class="card-img-overlay card5-overlay">
+    <h5 class="card-title fw-bold fst-italic" style="font-size:15px;">All Thanks And Appreciation</h5>
+    <p class="card-text">🕔 June 22, 2023</p>
+    <img src="Images/moaz.jpg" alt="" class="rounded-pill border border-2 border-white position-absolute photo-cover">
+   <p class="p-eng"> Eng.moaz mohamed</p>
+   <p class="p-dir">Director Of Developer</p>
+  </div>
+</div>
+     <div class="card card6 text-light col-6 col-md-4">
+  <img src="Images/trainer-2.jpg" class="card-img card-img5" alt="...">
+  <div class="card-img-overlay card5-overlay">
+    <h5 class="card-title fw-bold fst-italic" style="font-size:15px;">All Thanks And Appreciation</h5>
+    <p class="card-text">🕔 June 22, 2023</p>
+    <img src="Images/trainer-2.jpg" alt="" class="rounded-pill border border-2 border-white position-absolute photo-cover">
+   <p class="p-eng"> Eng.eman Mahmoud</p>
+   <p class="p-dir">Director Of Marketing</p>
+  </div>
+</div>
+     <div class="card card6 text-light col-6 col-md-4">
+  <img src="Images/trainer-3.jpg" class="card-img card-img5" alt="...">
+  <div class="card-img-overlay card5-overlay">
+    <h5 class="card-title fw-bold fst-italic" style="font-size:15px;">All Thanks And Appreciation</h5>
+    <p class="card-text">🕔 June 22, 2023</p>
+    <img src="Images/trainer-3.jpg" alt="" class="rounded-pill border border-2 border-white position-absolute photo-cover">
+   <p class="p-eng"> Eng.ahmed Mohamed</p>
+   <p class="p-dir">Director Of UI/UX</p>
+  </div>
+</div>
+    </div> <!-- "row -->
+  </div> <!-- container -->
+</section>
+ 
+
+<section> 
+<h3 class="text-center  fw-bold text-primary" Style="margin-top: 100px;">Cars News</h3>
+  <div class="container-md ">
+    <div class="row g-0 align-items-stretch">
+      <div class="card  card7 mb-3 w-100 mt-5" Style="box-shadow: 1px 1px 10px 3px rgba(0, 0, 0, 0.549); ">
+  <div class="row g-0">
+    <div class="col-md-4 image-cut1  d-md-none d-block">
+      <img src="Images/bmw m4.jpg" class="img-fluid  " alt="...">
+    </div>
+    <div class="col-md-8 p-3">
+      <div class="card-body">
+        <h5 class="card-title fs-3 text-primary fw-bold">Podcast Title</h5>
+        <p class="fw-bold  border-4 border-bottom border-primary pb-2 d-inline-block" Style="font-size: 12px;">Mon.May 25th 2020</p>
+       
+        <p class="card-text">In the world of BMW, passion goes far beyond driving itself; it extends to innovation, precision, and excellence in every detail of our vehicles and services. We are always committed to delivering the latest for those who appreciate superior performance and refined design, from cutting-edge models engineered with advanced technology, to exclusive offers carefully prepared to give you a truly distinctive and unforgettable driving experience. Follow our news section to stay up to date with everything new, whether it’s the launch of new BMW models, special events, performance enhancements, or innovative features that cater to every driving style. We are here to share our passion for automotive excellence and to provide you with an exceptional experience on every road, in every journey, and behind every BMW wheel.</p>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶Play Episode</a>
+      </div>
+    </div>
+    <div class="col-md-4 image-cut h-100 d-md-block d-none  ">
+      <img src="Images/bmw m4.jpg" class="img-fluid image-cut6  img-cut " alt="...">
+    </div>
+  </div>
+</div>
+    </div> <!-- row -->
+    <div class="row g-0 align-items-stretch">
+      <div class="card  card7 mb-3 w-100 mt-5" Style="box-shadow: 1px 1px 10px 3px rgba(0, 0, 0, 0.549); ">
+  <div class="row g-0">
+    <div class="col-md-4 image-cut1  d-md-none d-block">
+      <img src="Images/bmw m5.jpg" class="img-fluid  " alt="...">
+    </div>
+    <div class="col-md-4 image2-cut h-100 d-md-block d-none">
+      <img src="Images/bmw m5.jpg" class="img-fluid  img2-cut " alt="...">
+    </div>
+    <div class="col-md-8 p-3">
+      <div class="card-body">
+        <h5 class="card-title fs-3 text-primary fw-bold">Podcast Title</h5>
+        <p class="fw-bold  border-4 border-bottom border-primary pb-2 d-inline-block" Style="font-size: 12px;">Mon.May 25th 2020</p>
+       
+        <p class="card-text">In the world of BMW, passion goes far beyond driving itself; it extends to innovation, precision, and excellence in every detail of our vehicles and services. We are always committed to delivering the latest for those who appreciate superior performance and refined design, from cutting-edge models engineered with advanced technology, to exclusive offers carefully prepared to give you a truly distinctive and unforgettable driving experience. Follow our news section to stay up to date with everything new, whether it’s the launch of new BMW models, special events, performance enhancements, or innovative features that cater to every driving style. We are here to share our passion for automotive excellence and to provide you with an exceptional experience on every road, in every journey, and behind every BMW wheel.</p>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶Play Episode</a>
+      </div>
+    </div>
+    
+  </div>
+</div>
+    </div> <!-- row -->
+    <div class="row g-0 align-items-stretch">
+      <div class="card  card7 mb-3 w-100 mt-5" Style="box-shadow: 1px 1px 10px 3px rgba(0, 0, 0, 0.549); ">
+  <div class="row g-0">
+    <div class="col-md-4 image-cut1  d-md-none d-block">
+      <img src="Images/bmw m6.jpg" class="img-fluid  " alt="...">
+    </div>
+    <div class="col-md-8 p-3">
+      <div class="card-body">
+        <h5 class="card-title fs-3 text-primary fw-bold">Podcast Title</h5>
+        <p class="fw-bold  border-4 border-bottom border-primary pb-2 d-inline-block" Style="font-size: 12px;">Mon.May 25th 2020</p>
+       
+        <p class="card-text">In the world of BMW, passion goes far beyond driving itself; it extends to innovation, precision, and excellence in every detail of our vehicles and services. We are always committed to delivering the latest for those who appreciate superior performance and refined design, from cutting-edge models engineered with advanced technology, to exclusive offers carefully prepared to give you a truly distinctive and unforgettable driving experience. Follow our news section to stay up to date with everything new, whether it’s the launch of new BMW models, special events, performance enhancements, or innovative features that cater to every driving style. We are here to share our passion for automotive excellence and to provide you with an exceptional experience on every road, in every journey, and behind every BMW wheel.</p>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶Play Episode</a>
+      </div>
+    </div>
+    <div class="col-md-4 image-cut h-100 d-md-block d-none">
+      <img src="Images/bmw m6.jpg" class="img-fluid  img-cut " alt="...">
+    </div>
+  </div>
+</div>
+    </div> <!-- row -->
+    <div class="row g-0 align-items-stretch">
+      <div class="card  card7 mb-3 w-100 mt-5" Style="box-shadow: 1px 1px 10px 3px rgba(0, 0, 0, 0.549); ">
+  <div class="row g-0">
+    <div class="col-md-4 image-cut1  d-md-none d-block">
+      <img src="Images/bmw m8.jpg" class="img-fluid  " alt="...">
+    </div>
+    <div class="col-md-4 image2-cut h-100 d-md-block d-none">
+      <img src="Images/bmw m8.jpg" class="img-fluid  img2-cut " alt="...">
+    </div>
+    <div class="col-md-8 p-3">
+      <div class="card-body">
+        <h5 class="card-title fs-3 text-primary fw-bold">Podcast Title</h5>
+        <p class="fw-bold  border-4 border-bottom border-primary pb-2 d-inline-block" Style="font-size: 12px;">Mon.May 25th 2020</p>
+       
+        <p class="card-text">In the world of BMW, passion goes far beyond driving itself; it extends to innovation, precision, and excellence in every detail of our vehicles and services. We are always committed to delivering the latest for those who appreciate superior performance and refined design, from cutting-edge models engineered with advanced technology, to exclusive offers carefully prepared to give you a truly distinctive and unforgettable driving experience. Follow our news section to stay up to date with everything new, whether it’s the launch of new BMW models, special events, performance enhancements, or innovative features that cater to every driving style. We are here to share our passion for automotive excellence and to provide you with an exceptional experience on every road, in every journey, and behind every BMW wheel.</p>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶Play Episode</a>
+      </div>
+    </div>
+    
+  </div>
+</div>
+    </div> <!-- row -->
+  </div> <!-- container -->
+</section>
+
+
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+
+  <div class="col-sm-6 col-6 col-md-3 mb-4">
+    <div class="card soc-card justify-content-center" Style="width: 180px; height: 200px;">
+      <div class="card-body  text-center">
+        <h5 class="card-title fw-bold text-secondary fst-italic">Subscribe Now</h5>
+        <a href="" ><img src="Images/whatsapp.png" alt="" width="80" height="80" ></a>
+        <a href="#" class="btn btn-primary mt-3">Go To Link</a>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="col-sm-6 col-6 col-md-3 mb-4">
+    <div class="card soc-card justify-content-center" Style="width: 180px; height: 200px;">
+      <div class="card-body  text-center">
+        <h5 class="card-title fw-bold text-secondary fst-italic">Subscribe Now</h5>
+        <a href="" ><img src="Images/instagram.png" alt="" width="80" height="80" ></a>
+        <a href="#" class="btn btn-primary mt-3">Go To Link</a>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="col-sm-6 col-6 col-md-3 mb-4">
+    <div class="card soc-card justify-content-center" Style="width: 180px; height: 200px;">
+      <div class="card-body  text-center">
+        <h5 class="card-title fw-bold text-secondary fst-italic">Subscribe Now</h5>
+        <a href="" ><img src="Images/linkedin.png" alt="" width="80" height="80" ></a>
+        <a href="#" class="btn btn-primary mt-3">Go To Link</a>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="col-sm-6 col-6 col-md-3 mb-4">
+    <div class="card soc-card justify-content-center" Style="width: 180px; height: 200px;">
+      <div class="card-body  text-center">
+        <h5 class="card-title fw-bold text-secondary fst-italic">Subscribe Now</h5>
+        <a href="" ><img src="Images/twitter.png" alt="" width="80" height="80" ></a>
+        <a href="#" class="btn btn-primary mt-3">Go To Link</a>
+      </div>
+    </div>
+  </div>
+  
+</div> <!-- row -->
+</div> <!-- container -->
+
+
+
+<footer>
+  <div class="container-fluid" style="margin-top: 100px; background-color: #001F3D;">
+   <br>
+   <hr class="text-light">
+   <div class="container mt-5 d-none d-sm-block justify-content-center">
+    <div class="row">
+      <div class="text-center col-6 col-md-4">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Good Company</p>
+        </div>
+      </div>
+
+      <div class="text-center col-6 col-md-4">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Important Links</p>
+        </div>
+      </div>
+
+      <div class="text-center col-6 col-md-4">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Vision</p>
+        </div>
+      </div>
+    </div> <!-- row -->
+    <hr class="text-light">
+    <div class="row text-center">
+     <div class="col-sm-4 text-light">
+      <p>Tel: 000-000-000</p>
+      <p>Address: EGYPT</p>
+      <p>Fax: 000-000-000</p>
+     </div>
+     <div class="col-sm-4 text-light">
+      <p>Visit Us</p>
+      <p>Take A Look</p>
+      <p>Your Health Is More Important</p>
+     </div>
+     <div class="col-sm-4 text-light">
+      <p>Services For All</p>
+      <p>Provide Best Services</p>
+      <p>You Will Be Better Than Before</p>
+     </div>
+    </div> <!-- row -->
+    <hr class="text-light">
+    <h5 class="text-primary text-center"><p>© 2025 FoodExpress. All Rights Reserved. Designed By Eng/ Moaz Mohamed</p>
+    </h5>
+    <br>
+   </div> <!-- container -->
+   <div class="container mt-5 d-block d-sm-none">
+    <div class="row justify-content-center">
+
+      <div class="text-center col-12">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Good Company</p>
+        </div>
+      </div>
+      <div class="row text-center">
+     <div class="col-12 text-light">
+      <p>Tel: 000-000-000</p>
+      <p>Address: EGYPT</p>
+      <p>Fax: 000-000-000</p>
+     </div>
+     <hr class="text-light">
+
+
+      <div class="text-center  col-12">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Good Company</p>
+        </div>
+      </div>
+      <div class="row text-center">
+     <div class="col-12 text-light">
+     <p>Visit Us</p>
+      <p>Take A Look</p>
+      <p>Your Health Is More Important</p>
+     </div>
+     <hr class="text-light">
+    
+      <div class="text-center col-12">
+        <img src="Images/bmw.svg" width="100" height="100" alt="">
+        <div class="fs-5 fw-bold text-light mt-2">
+          <p>Good Company</p>
+        </div>
+      </div>
+      <div class="row text-center">
+     <div class="col-12 text-light">
+      <p>Services For All</p>
+      <p>Provide Best Services</p>
+      <p>You Will Be Better Than Before</p>
+     </div> 
+    </div> <!-- row -->
+    
+   </div> <!-- container -->
+   <hr class="text-light">
+    <h5 class="text-primary text-center d-block"><p>© 2025 FoodExpress. All Rights Reserved. Designed By Eng/ Moaz Mohamed</p>
+    </h5>
+    <br>
+  </div> <!-- container-fluid -->
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

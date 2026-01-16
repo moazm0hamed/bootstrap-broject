@@ -1,0 +1,146 @@
+
+
+.horas{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    font-size: 30px !important;
+    border-right:2px solid rgba(0, 0, 0, 0.633) ;
+    padding-right: 15px;
+}
+.carousel-caption{
+    background-color: rgba(0, 0, 0, 0.438);
+}
+.card1{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( to top,#213448,#ABE0F0) !important;
+}
+.div4, .div5{
+    background-color:#547792!important;
+}
+.accordion-button{
+    background-color: #94B4C1 !important;
+}
+.div6{
+    height: 300px !important;
+}
+
+.card5{
+    box-shadow: 1px 1px 20px 2px gray;
+    transform:scale(1) ;
+    transition: 0.5s;
+}
+.card5:hover{
+     transform: scale(1.1);
+}
+.btn-show{
+    margin-left: 300px !important;
+}
+
+.card6{
+    width: 350px !important;
+    height: 250px !important;
+    border-radius: 20px !important;
+    border: none !important;
+    position: relative !important;
+    transform:scale(1) ;
+    transition: 0.5s;
+}
+.card6:hover{
+    transform: scale(0.9);
+}
+
+.card-img5{
+    width: 350px !important;
+    height: 250px !important;
+    border: 1px solid black;
+    border-radius: 20px !important;
+}
+.card5-overlay{
+    width: 100% !important;
+    height: 100% !important;
+    background-color: rgba(0, 0, 0, 0.386) !important;
+    position: absolute !important; 
+    margin-left: 12px;
+    border-radius: 20px !important;
+}
+.photo-cover{
+    width: 70px !important;
+    height: 90px !important;
+    margin-top: 10px;
+    object-fit: cover !important;
+}
+.p-eng{
+    padding-top: 110px;
+    font-size: 15px;
+    
+}
+.p-dir{
+    margin-top: -10px;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: italic;
+}
+.image-cut{
+    position: relative;
+    overflow: hidden !important;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        15% 100%
+    ) !important;
+   
+    
+}
+
+.img-cut{
+    height:100% !important ;
+    transform: scale(1);
+    transition: 1s;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        15% 100%
+    ) !important;
+}
+.card7{
+    overflow: hidden;
+}
+.card7:hover .img-cut{
+    transform: scale(1.1);
+} 
+
+.image2-cut{
+       position: relative;
+    overflow: hidden !important;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        85% 100%,
+        0 100%
+    ) !important;
+}
+.img2-cut{
+    height:100% !important ;
+    transform: scale(1);
+    transition: 1s;
+     clip-path: polygon(
+        0 0,
+        100% 0,
+        85% 100%,
+        0 100%
+    ) !important;
+}
+.card7:hover .img2-cut{
+    transform: scale(1.1);
+} 
+.soc-card{
+    cursor: pointer;
+    transform: scale(1);
+    transition: 0.5s;
+}
+.soc-card:hover{
+     transform: scale(1.05);
+}
